@@ -16,7 +16,7 @@ API REST do **Project Manager**, uma plataforma de gerenciamento de projetos em 
 Pré-requisito: **Docker Desktop** instalado e aberto.
 
     git clone <URL_DO_REPOSITORIO>
-    cd project-manager-api
+    cd Desafio-API---Giovanna-Farias-Caetano
     docker compose up --build
 
 Depois que subir:
@@ -73,5 +73,6 @@ Para parar: `docker compose down` (os dados do banco são mantidos). Para apagar
       common/pipes/   validação de IDs
       tasks/          módulo de tarefas (controller, service, schema, DTOs, enums)
       users/          módulo de usuários
+
 
 
