@@ -15,7 +15,7 @@ API REST do **Project Manager**, uma plataforma de gerenciamento de projetos em 
 
 Pré-requisito: **Docker Desktop** instalado e aberto.
 
-    git clone <URL_DO_REPOSITORIO>
+    git clone https://github.com/annacaetano/Desafio-API---Giovanna-Farias-Caetano.git
     cd Desafio-API---Giovanna-Farias-Caetano
     docker compose up --build
 
